@@ -1,0 +1,17 @@
+[
+  {
+    "id": "test_doc_1",
+    "title": "Password reset",
+    "text": "Users can reset their password from the login page by clicking 'Forgot password'. A reset link is sent to the registered email address."
+  },
+  {
+    "id": "test_doc_2",
+    "title": "Two-factor authentication",
+    "text": "Two-factor authentication can be enabled from Security Settings. Supported methods are authenticator app and SMS."
+  },
+  {
+    "id": "test_doc_3",
+    "title": "Unsupported request types",
+    "text": "Support answers should not provide legal advice, tax advice, or guarantees about processing times beyond what is stated in the knowledge base. When information is missing, the assistant should say it does not have enough information and direct the user to human support."
+  }
+]

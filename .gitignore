@@ -1,0 +1,45 @@
+# ── Secrets (never commit) ──────────────────────────────────────
+.env
+
+# ── Python ──────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# ── Test / coverage caches ──────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# ── IDE / editor / local notes ──────────────────────────────────
+.cursor/
+.idea/
+.vscode/
+*.ipynb
+test_api.ipynb
+
+# ── OS junk ─────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Optional heavy caches (embeddings model download) ───────────
+.cache/
+models/
+
+# ── Local handoff copies (duplicates of root project) ───────────
+/dearuser/
+/dearclaude/
+
+# ── Local reference docs (not part of submission) ───────────────
+/gemini_doc/
+
+/gemini_doc
